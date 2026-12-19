@@ -179,3 +179,33 @@ header .social-icons a { margin: 0 5px 0 0; }
 
 .publication-heading { margin-bottom: 0; }
 .publications .links .btn { font-size: 12px; }
+
+.page-tabs {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #8885;
+}
+.page-tabs a {
+  scroll-margin-top: 4rem;
+  padding: .55rem .2rem;
+  border-bottom: 3px solid transparent;
+  font-weight: 500;
+}
+.page-tabs:not(:has(#gallery:target)) #home,
+.page-tabs #gallery:target {
+  color: inherit;
+  border-bottom-color: currentColor;
+}
+.gallery-panel,
+.page-tabs:has(#gallery:target) ~ .profile-panel,
+.gallery-panel:has(figure) .gallery-empty { display: none; }
+.page-tabs:has(#gallery:target) ~ .gallery-panel { display: block; }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.5rem 1rem;
+}
+.gallery-grid figure { margin: 0; }
+.gallery-grid img { display: block; width: 100%; border-radius: 6px; }
+.gallery-grid figcaption { margin-top: .5rem; font-size: .95em; }
